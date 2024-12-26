@@ -11,4 +11,8 @@ This plugin is licensed under the GNU General Public License v2.0. For more info
 
 - [MightyMCoder](https://github.com/MightyMCoder)
 
+## Contact
+
+If you have any questions or need further assistance, feel free to [open an issue](https://github.com/MightyMCoder/InventoryManager/issues) or [contact me on GitHub](https://github.com/MightyMCoder).
+
 For acknowledgements and contributions, refer to the [Acknowledgements](Acknowledgements) guide.
