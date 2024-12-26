@@ -9,6 +9,6 @@ This plugin is licensed under the GNU General Public License v2.0. For more info
 
 ## Authors
 
-- [MightyMCoder](https://github.com/MightyMCoder).
+- [MightyMCoder](https://github.com/MightyMCoder)
 
 For acknowledgements and contributions, refer to the [Acknowledgements](Acknowledgements) guide.
