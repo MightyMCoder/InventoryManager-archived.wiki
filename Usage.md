@@ -13,7 +13,8 @@ After installing and activating the plugin, you can manage the inventory through
 
 Configuration is managed through the preferences button on the InventoryManager start page. Here you can adjust various settings and use specific plugin options:
 - Edit and add item fields
-- Export and import data
+- Setup export filename
+- Import previously exported data
 - Uninstall all data from the database (cleanup plugin)
 - Modify user permissions for plugin usage
 
